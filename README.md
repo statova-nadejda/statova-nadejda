@@ -1,4 +1,6 @@
-![profile image](./images/image2.jpg)
+<p align="center">
+  <img src="./images/paw1.jpg" alt="profile image" width="960">
+</p>
 
 [![Typing SVG](http://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=30B6F7&width=435&lines=Hi+there%2C+I'm+Statova+Nadejda+%F0%9F%91%8B%F0%9F%8F%BC;Applied+Computer+Science+Student+)](https://git.io/typing-svg)
 
@@ -42,6 +44,6 @@ I am a student at Moldova State University, majoring in **Applied Computer Scien
 - 🌐 Follow my socials!
 
 
-[<img src="./images/linkedin.png" height="30em" alt="Follow on LinkedIn" align="center"/>](https://www.linkedin.com/in/nadejda-statova-abb884328/)
-[<img src="./images/instagram.png" height="30em" alt="Follow on Instagram" align="center"/>](https://www.instagram.com/nadine__25/) 
-[<img src="./images/facebook.png" height="30em" alt="Follow on Facebook" align="center"/>](https://www.facebook.com/profile.php?id=61587042996925&sk=about)
+[<img src="./images/linkedin.png" height="30em" alt="Follow on LinkedIn"/>](https://www.linkedin.com/in/nadejda-statova-abb884328/)
+[<img src="./images/instagram.png" height="30em" alt="Follow on Instagram"/>](https://www.instagram.com/nadine__25/) 
+[<img src="./images/facebook.png" height="30em" alt="Follow on Facebook"/>](https://www.facebook.com/profile.php?id=61587042996925&sk=about)
